@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "vcorpconcierto",
+  "version": "1.0.0",
+  "name": "V.Corp: Nuestra Sagrada Gala",
+  "description": "Concierto en estadio con camaras cinematicas, cantantes gigantes y karaoke.",
+  "icon": "assets/vcorpconcierto/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.vcorp.concierto.VCorpConcierto"],
+    "client": ["com.vcorp.concierto.client.ConciertoCliente"]
+  },
+  "mixins": ["vcorpconcierto.mixins.json"],
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "1.21.1", "java": ">=21", "fabric-api": "*" }
+}

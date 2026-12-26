@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.vcorp.concierto.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["CameraMixin", "InGameHudMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
